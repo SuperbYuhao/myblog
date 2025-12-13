@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Pages on Yuhao Blog</title>
+        <link>http://localhost:1313/page/</link>
+        <description>Recent content in Pages on Yuhao Blog</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Wed, 01 Jan 2025 00:00:00 +0000</lastBuildDate><atom:link href="http://localhost:1313/page/index.xml" rel="self" type="application/rss+xml" /><item>
+        <title>About</title>
+        <link>http://localhost:1313/page/about/</link>
+        <pubDate>Wed, 01 Jan 2025 00:00:00 +0000</pubDate>
+        
+        <guid>http://localhost:1313/page/about/</guid>
+        <description>&lt;h1 id=&#34;-hi我是-yuhao&#34;&gt;👋 Hi，我是 Yuhao
+&lt;/h1&gt;&lt;p&gt;欢迎来到我的博客！&lt;br&gt;
+我是一个热爱 &lt;strong&gt;技术、效率、工具、写作&lt;/strong&gt; 的人。&lt;br&gt;
+这个博客主要用于记录我在学习与生活中的思考、技术积累和折腾笔记。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-这里你能看到什么&#34;&gt;✨ 这里你能看到什么？
+&lt;/h2&gt;&lt;ul&gt;
+&lt;li&gt;📘 技术文章：Hugo / 前端 / 后端 / DevOps / 程序员工具&lt;/li&gt;
+&lt;li&gt;🧪 实验项目：我在折腾的一些小玩意&lt;/li&gt;
+&lt;li&gt;🧭 思考沉淀：读书、生活、成长方面的记录&lt;/li&gt;
+&lt;li&gt;🛠️ 教程与指南：我自己踩过坑之后整理的经验分享&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;我希望这里能成为 &lt;strong&gt;我的数字花园&lt;/strong&gt;，慢慢成长，慢慢变好。&lt;/p&gt;
+&lt;hr&gt;
+</description>
+        </item>
+        
+    </channel>
+</rss>
