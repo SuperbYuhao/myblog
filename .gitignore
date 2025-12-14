@@ -1,0 +1,49 @@
+# ========================
+# Go build artifacts
+# ========================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go binaries (your CLI output)
+imgtool
+imgtool-*
+
+# Go test & coverage
+*.test
+*.out
+coverage/
+
+# ========================
+# Go workspace files
+# ========================
+go.work
+go.work.sum
+
+# ========================
+# IDE: GoLand / JetBrains
+# ========================
+.idea/
+*.iml
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+
+# ========================
+# Temporary / logs
+# ========================
+*.log
+tmp/
+temp/
+
+# ========================
+# Optional: vendor (only if you use Go modules normally)
+# ========================
+vendor/
+
+public/
+resources/

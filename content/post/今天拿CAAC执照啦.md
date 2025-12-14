@@ -1,6 +1,6 @@
 +++
 date = '2025-12-13T02:09:49+08:00'
-draft = true
+draft = false
 title = '今天拿CAAC执照啦'
 +++
 

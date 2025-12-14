@@ -1,0 +1,11 @@
+{{- $pages := where .Site.RegularPages "Section" "in" .Site.MainSections -}}
+[
+{{- range $index, $page := $pages -}}
+{{- if $index }},{{ end }}
+{
+"title": {{ $page.Title | jsonify }},
+"contents": {{ $page.Plain | jsonify }},
+"permalink": {{ $page.Permalink | jsonify }}
+}
+{{- end -}}
+]

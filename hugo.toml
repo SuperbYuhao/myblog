@@ -1,0 +1,133 @@
+baseURL = "https://blog.yuhao.uno/"
+languageCode = "zh-cn"
+title = "Yuhao"
+theme = "github.com/CaiJimmy/hugo-theme-stack/v3"
+
+[outputs]
+home = ["HTML", "RSS", "JSON"]
+
+[pagination]
+pagerSize = 10
+
+[author]
+name = "Yuhao"
+email = "superbyuhao@163.com"
+
+[menu]
+
+[[menu.main]]
+name = "首页"
+url = "/"
+weight = 1
+identifier = "home"
+[menu.main.params]
+icon = "home"
+newTab = false
+
+[[menu.main]]
+name = "归档"
+url = "/archives"
+weight = 2
+identifier = "archives"
+[menu.main.params]
+icon = "archives"
+newTab = false
+
+[[menu.main]]
+name = "标签"
+url = "/tags"
+weight = 3
+identifier = "tags"
+[menu.main.params]
+icon = "tag"
+newTab = false
+
+[[menu.main]]
+name = "关于"
+url = "/page/about/"
+weight = 4
+[menu.main.params]
+icon = "user"
+newTab = false
+
+[params]
+favicon = "/favicon.ico"
+mainSections = ["post"]
+
+[params.colorScheme]
+toggle = true
+default = "auto"
+
+[params.sidebar]
+compact = false
+emoji = "🍀"
+subtitle = "一个写代码和生活记录的地方"
+
+[params.sidebar.avatar]
+enabled = true
+src = "img/avatar.webp"
+
+[params.widgets]
+
+## ===== 首页右侧 =====
+[[params.widgets.homepage]]
+type = "search"
+
+[[params.widgets.homepage]]
+type = "archives"
+
+[[params.widgets.homepage]]
+type = "categories"
+[params.widgets.homepage.params]
+limit = 18
+
+[[params.widgets.homepage]]
+type = "tag-cloud"
+[params.widgets.homepage.params]
+limit = 18
+
+
+## ===== 文章页右侧 =====
+[[params.widgets.page]]
+type = "toc"
+
+[[params.widgets.page]]
+type = "categories"
+[params.widgets.page.params]
+limit = 10
+
+[[params.widgets.page]]
+type = "tag-cloud"
+[params.widgets.page.params]
+limit = 10
+
+[params.article]
+headingAnchor = true
+toc = true
+math = true
+
+[[params.social]]
+name = "GitHub"
+icon = "github"
+url = "https://github.com/superbyuhao"
+
+# ===== 评论关闭 =====
+#[params.comments]
+#enabled = false
+#provider = "giscus"
+
+#[params.comments.giscus]
+#repo = "yourname/yourrepo"
+#repoID = "REPO_ID"
+#category = "General"
+#categoryID = "CATEGORY_ID"
+#mapping = "pathname"
+#reactionsEnabled = 1
+
+[params.search]
+enable = true
+type = "fuse"
+index = "/index.json"
+
+[params.openGraph]
+enable = true
