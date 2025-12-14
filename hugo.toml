@@ -26,7 +26,7 @@ newTab = false
 
 [[menu.main]]
 name = "归档"
-url = "/archives"
+url = "/page/archives/"
 weight = 2
 identifier = "archives"
 [menu.main.params]
@@ -34,21 +34,38 @@ icon = "archives"
 newTab = false
 
 [[menu.main]]
-name = "标签"
-url = "/tags"
-weight = 3
-identifier = "tags"
-[menu.main.params]
-icon = "tag"
-newTab = false
-
-[[menu.main]]
 name = "关于"
 url = "/page/about/"
-weight = 4
+weight = 3
+identifier = "about"
 [menu.main.params]
 icon = "user"
 newTab = false
+
+[[menu.main]]
+name = "友链"
+url = "/page/links/"
+weight = 4
+identifier = "links"
+[menu.main.params]
+icon = "link"
+newTab = false
+
+[[menu.social]]
+identifier = "github"
+name = "GitHub"
+url = "https://github.com/superbyuhao"
+
+[menu.social.params]
+icon = "github"
+
+[[menu.social]]
+identifier = "mail"
+name = "Mail"
+url = "mailto:superbyuhao@163.com"
+
+[menu.social.params]
+icon = "mail"
 
 [params]
 favicon = "/favicon.ico"
@@ -65,7 +82,7 @@ subtitle = "一个写代码和生活记录的地方"
 
 [params.sidebar.avatar]
 enabled = true
-src = "img/avatar.webp"
+src = "img/avatar.png"
 
 [params.widgets]
 
@@ -90,16 +107,6 @@ limit = 18
 ## ===== 文章页右侧 =====
 [[params.widgets.page]]
 type = "toc"
-
-[[params.widgets.page]]
-type = "categories"
-[params.widgets.page.params]
-limit = 10
-
-[[params.widgets.page]]
-type = "tag-cloud"
-[params.widgets.page.params]
-limit = 10
 
 [params.article]
 headingAnchor = true
